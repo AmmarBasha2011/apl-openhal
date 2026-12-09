@@ -1,20 +1,20 @@
 {
-  "name": "openhal",
-  "package": "openhal",
-  "version": "1.0.0",
-  "title": "مكتبة openhal — مكتبة hal للغة APL للغة APL",
-  "description": "مكتبة hal للغة APL. كلمات عربية للغة APL تلف حزمة hal.",
-  "entry": "openhal_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "openhal"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "openhal"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-openhal"
+ "name": "openhal",
+ "package": "openhal",
+ "version": "1.0.0",
+ "title": "مكتبة openhal للغة APL",
+ "description": "مكتبة hal للغة APL. كلمات عربية للغة APL تلف حزمة hal.",
+ "entry": "openhal_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "openhal"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "openhal"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-openhal"
 }
